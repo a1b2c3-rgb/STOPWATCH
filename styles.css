@@ -1,0 +1,66 @@
+body{
+    background-color: rgba(218, 216, 216, 0.641);
+    text-align: center;
+}
+.container{
+    border: 2px solid gray;
+    width: 400px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 40px;
+    background-color: rgb(163, 158, 158);
+}
+#display{
+    font-size: 70px;
+    font-weight: bold;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: white;
+    border-radius: 40px;
+    padding: 10px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+h1{
+    color: rgb(169, 35, 35);
+    font-weight: bold;
+    font-size: 40px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+button{
+    padding: 5px;
+    border-radius: 10px;
+    border: none;
+    font-weight: bold;
+    font-size: 30px;
+    margin-right: 5px;
+    color: white;
+    cursor: pointer;
+    /* transition: 0.5s ease; */
+}
+#start{
+    background-color: rgb(132, 217, 5);
+}
+#start:hover{
+    background-color: rgb(117, 193, 3);
+}
+#start:active{
+    background-color: rgb(113, 185, 5);
+}
+#stop{
+    background-color: rgb(231, 8, 8);
+}
+#stop:hover{
+    background-color: rgb(196, 10, 10);
+}
+#stop:active{
+    background-color: rgb(172, 5, 5);
+}
+#reset{
+    background-color: rgb(17, 51, 220);
+}
+#reset:hover{
+    background-color: rgb(16, 42, 170);
+}
+#reset:active{
+    background-color: rgb(5, 29, 151);
+}
